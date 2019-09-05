@@ -1,6 +1,12 @@
+Student ID 26 : Madhuri Sarode
+Student ID 12 : Chennupati,Bhargavi Saipoojitha
+Student ID Bhavana Deepti
+
+IntelliJ is installed and Source code, sample input files are downloaded into Virtual machine folder.
+
 1. Running the map reduce program to find the word count
 
-The WordCount project is imported into IntelliJ workspace
+The WordCount project is imported into IntelliJ workspace as a maven project
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP2/IntelliJ.png)
 
 
@@ -33,7 +39,10 @@ The WordCount is successfully accomplished by the mapreduce job
 The appropriate code changes are as follows
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP2/Question2_Code.png)
 
-The input is in the same path, the sample text file
-Maven build and install is done with the commands used above.
+The input is in the same path, the sample text file.
+Maven build and install is done with the following commands.
+
+maven clean install
+
 Once the new jar is created, it is run using the hadoop command and the following is the output which has a file that only counted and recorded the words starting with 'a'.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP2/Question2_Code.png)
