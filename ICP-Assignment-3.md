@@ -58,10 +58,12 @@ The built project would have generated a target directory holding the jar file. 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJarRunResult1b.png)
 
 
-Once the program finishes executing, the output file is generated which holds the values of the resultant matrix
+Once the program finishes executing, the Hadoop Job can be viewed using the URL obtained during jar execution
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJobURL.png)
+
+
+ The output file is generated which holds the values of the resultant matrix
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/outputfile.png)
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/OutputfileView.png)
 
-The Hadoop Job can be viewed using the URL obtained during jar execution
-![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJobURL.png)
