@@ -36,4 +36,32 @@ The above operation is carried out using the java code as follows uploaded here
 
 The inputfile with the matix values is created [InputMatrices.txt](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/code/InputMatrices.txt)
 
+It is pushed onto HDFS file system using the command 
 
+**`> hdfs dfs -put MatrixInput.txt /user/cloudera/ICP3`**
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/PushInputFileOntoHDFS.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/inputfile.png)
+
+The File details are as follows
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/InputFileView.png)
+
+The project is built using maven build tool
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/MavenInstall.png)
+
+
+The built project would have generated a target directory holding the jar file. This jar file is executed to run the program on cluster.
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJarRunResult1a.png)
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJarRunResult1b.png)
+
+
+Once the program finishes executing, the output file is generated which holds the values of the resultant matrix
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/outputfile.png)
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/OutputfileView.png)
+
+The Hadoop Job can be viewed using the URL obtained during jar execution
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/HadoopJobURL.png)
