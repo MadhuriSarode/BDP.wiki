@@ -30,6 +30,39 @@ Multiplied Result M*N is
           58  64
          139 154
 
+
+# **Algorithm:**
+
+**The map function**
+
+For each element of M, do
+
+Produce (key,value) pairs as ( (i,k),(M,j,mij)) , for k = 1,2 … up to number of columns of N
+For each element of n, do
+
+Produce (key,value) pairs as ( (i,k),(N,j,njk)) , for I = 1,2 … up to number of rows of M
+
+
+Return set of (key,value) pairs that each key ,(i,k) , has a list with values (M,j,mij) and (N,j,njk) for all possible values of j
+
+
+**The Reduce function**
+
+For each key(i,k) do
+
+Sort values begin with M by j in listM
+
+Sort values begin with N by j in listN
+
+Multiply mij and nik for ‘j’th value of each list
+
+Sum up mij * njk
+
+Return (i,k) , Summation of mij * njk 
+
+
+
+
 The above operation is carried out using the java code as follows uploaded here 
 -->BDP/ICP3/code/[MatrixMultiplier.java](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/code/MatrixMultiplier.java)
 
