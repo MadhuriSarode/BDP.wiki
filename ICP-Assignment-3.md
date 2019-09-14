@@ -1,6 +1,8 @@
-Student ID : 26 Madhuri Sarode
-Student ID : 12 Chennupati,Bhargavi Saipoojitha
-Student ID : 20 Bhavana Deepti
+**Student ID : 26 Madhuri Sarode**
+
+**Student ID : 12 Chennupati,Bhargavi Saipoojitha**
+
+**Student ID : 20 Bhavana Deepti**
 
 The advanced Map reduce algorithms such as matrix multiplication, breath first search and depth first search are implemented using the IDE IntelliJ and maven build tool.
 
