@@ -83,7 +83,8 @@ It is pushed onto HDFS file system using the command
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/inputfile.png)
 
 The File details are as follows. As seen, the two matrices input is given in the same file, the matrix name at the start of each row indicates which matrix values are being input. The values of the matrices is specified using the coordinates such as (row,column). The Pattern of the input file is therefore
-**'Matrix Name' , row, column, value at that specific co-ordinate **
+ 
+**_`'Matrix Name' , row, column, value at that specific co-ordinate`_**
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/InputFileView.png)
 
