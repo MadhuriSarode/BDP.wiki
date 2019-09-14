@@ -1,8 +1,8 @@
-The advanced Map reduce algorithms are such as matrix multiplication, breath first search and depth first search are implemented .IDE used is IntelliJ and maven build tool is used.
+The advanced Map reduce algorithms such as matrix multiplication, breath first search and depth first search are implemented using the IDE IntelliJ and maven build tool.
 
 Program 1 : Matrix Multiplication
 
-Two input matrices of the order M(2*3) and N (3*2) are considered for multiplication.The matrices values are written onto the input file as follows.
+Two input matrices of the order M(2,3) and N (3,2) are considered for multiplication.The matrices values are written onto the input file as follows.
 Prefixed with the matrix name, values at each position in the matrix is specified by using row and column numbers,  
  and each value is separated by ',' .
 
@@ -43,7 +43,8 @@ It is pushed onto HDFS file system using the command
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/PushInputFileOntoHDFS.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/inputfile.png)
 
-The File details are as follows
+The File details are as follows. As seen, the two matrices input is given in the same file, the matrix name at the start of each row indicates which matrix values are being input. The values of the matrices is specified using the coordinates such as (row,column). The Pattern of the input file is therefore
+**'Matrix Name' , row, column, value at that specific co-ordinate **
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/InputFileView.png)
 
