@@ -23,7 +23,7 @@ Matrix N is
 
     7  8
     9  10   
-    11  12
+   11  12
 
 Multiplied Result M*N is
 
