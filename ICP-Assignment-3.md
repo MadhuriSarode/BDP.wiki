@@ -21,9 +21,9 @@ Matrix M is
 
 Matrix N is
 
-    7  10
-    8  11   
-    9  12
+    7  8
+    9  10   
+    11  12
 
 Multiplied Result M*N is
 
