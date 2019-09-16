@@ -112,3 +112,20 @@ The depth first search and breadth first search algorithm has been implemented u
 The following java file has the code for the same.[TreeSearchAlgorithm.java](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/code/TreeSearchAlgorithm.java)
 The Tree traversal is recorded for both cases and output is printed.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/TreeSearchOutput.png)
+
+The following is the input format of the graph. The matrix of vetrices connections from each node to the others is as follows
+
+       Node —> 0	1	2	3	4
+       |
+       0	0	1	0	0	1
+
+       1	1	0	1	1	1
+
+       2	0	1	0	1	0
+
+       3	0	1	1	0	1
+
+       4	1	1	0	1	0
+
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/TreeSearchInput.png)
