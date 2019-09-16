@@ -108,3 +108,7 @@ Once the program finishes executing, the Hadoop Job can be viewed using the URL 
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/OutputfileView.png)
 
+The depth first search and breadth first search algorithm has been implemented using map reduce.
+The following java file has the code for the same.[TreeSearchAlgorithm.java](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/code/TreeSearchAlgorithm.java)
+The Tree traversal is recorded for both cases and output is printed.
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP3/Screenshots/TreeSearchOutput.png)
