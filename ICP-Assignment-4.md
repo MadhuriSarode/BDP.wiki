@@ -10,6 +10,11 @@
 In this assignment, hive query language is explored by creating database tables in hive using HiveQL.
 HIVE supports queries expressed in SQL-like language called HiveQL which are compiled into MapReduce jobs that are executed on Hadoop. It is a data  warehousing system to store _structured_ data on Hadoop  file system.
 
+**`Since the data set in each table will be huge, querying it using SQL is a slower and daunting task , map reduce is better way of handling such a problem. Each query execution creates a MapReduce job to process the data request in a faster manner. Multiple mappers and reducers are created to distribute the task. The HQL is a high level query which makes it easier for the end user to manipulate and handle data without getting into low level map reduce jobs written for each query.`**
+
+***
+
+
 A working database can be created under hive and it can be used for further operations. If no database is created, then all the created tables and dataset will be saved in **`default`** database.
 
 
@@ -25,7 +30,7 @@ A working database can be created under hive and it can be used for further oper
 ***
 
 
-**`Since the data set in each table will be huge, querying it using SQL is a slower and daunting task , map reduce is better way of handling such a problem. Each query execution creates a MapReduce job to process the data request in a faster manner. Multiple mappers and reducers are created to distribute the task. The HQL is a high level query which makes it easier for the end user to manipulate and handle data without getting into low level map reduce jobs written for each query.`**
+
 
 ### Part 1 - DataSet PetrolData
 
@@ -103,3 +108,43 @@ C)Display of total number of medals each country won with name along with total 
 
 D)Number of gold medals each country won
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/OlympicQuery4.png)
+***
+
+D)Countries which got medal for shooting , year wise classification
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/OlympicQuery5.png)
+
+
+***
+
+### Part 3 - Dataset MovieLens
+
+1) Creation of Movies, ratings and users table and loading of the data from the respective files movies.csv, ratings.csv, and users.csv onto the respective table.
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesTableAndLoadData.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/RatingsUsersTableLoadData.png)
+
+
+The data can be viewed in the tables 
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/Movies.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/Ratings.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/Users.png)
+
+***
+
+A)List of all movies with genre of movie is “Action” and “Drama”
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery1Part1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery1Part2.png)
+
+B)List of movie ids of all movies with rating equal to 5.
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery2Part1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery2Part2.png)
+
+C)Top 11 average rated "Action" movies with descending order of rating.
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery3Part1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery3Part2.png)
+
+
+
+
+
