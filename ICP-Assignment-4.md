@@ -145,6 +145,30 @@ C)Top 11 average rated "Action" movies with descending order of rating.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/MoviesQuery3Part2.png)
 
 
+## Bonus Question
+
+List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
+
+select m.title, m.genre from movies m join ratings r on m.movie_id = r.movie_id join users u on u.user_id = r.user_id and u.gender like '%M%' where ( m.genre like '%Action%' or m.genre like '%Drama%') group by m.title, m.genre having avg(r.rating)> 4.4 and avg(r.rating)<4.9;
+
+The solution requires 3 joins to be performed on movies,ratings and users table. 
+        a) Movies table and ratings table is joined using the key movie_id
+
+        b) Ratings and users table is joined using key user_id
+
+        c) The ratings of male users are alone selected using like %M% condition on user.gender field
+
+        d) The movie genre of only action and drama are selected using like %Action% , %Drama%
+
+        e) The results selected are grouped using movie titles and movie genres.
+
+        f) The rows selected satisfying all the conditions above are again filtered on the ratings field, using 
+           avg function, only those rows are selected which has an average rating >4.4 and <4.9
+
+
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/BonusQuestionPart1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP4/ScreenShots/BonusQuestionPart2.png)
+
 
 
 
