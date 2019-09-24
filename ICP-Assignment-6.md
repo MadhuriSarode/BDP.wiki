@@ -7,6 +7,13 @@
 
 # Parallel Indexing : Solr and Lucene
 
+A core is a running instance of Lucene along with all of the solr configuration.
+The default request handler is select. The result of the data can be obtained in JSON,CSV,XML etc.
+The response has a URL which contains the details of the query passed. Looking at the response in an XML structure we can see that it has the following components
+    a)Response header- In it if the status is 0, query got executed with no errors. Qtime is the query time. 
+                        params are the parameters being passed from the query.
+    b)Response - contains the `docs` which has set of fields. Also number of rows/elements/docs found is also 
+                  specified at the start with the parameter numFound=x
 
 ***
 1)Film Dataset
