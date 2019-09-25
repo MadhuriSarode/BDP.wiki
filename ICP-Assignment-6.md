@@ -86,22 +86,26 @@ The different fields of the file can be viewed in schema browser.
 The schema.xml file can be viewed under files tab.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a7.png)
 
-Query 1
-The query select id,author_t,genre_s from films where author_t:Gary Lennon and genre_s:Musical ; is executed to get the following result.
+**Query 1**
+
+Select id,author_t,genre_s from films where author_t:Gary Lennon and genre_s:Musical ; is executed to get the following result.
 The result is in the CSV format
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a8.png)
 
-Query  2
+**Query  2**
+
 Select  name,author_t from films where  features_t:[2004-07-04 to *] 
 The result is in csv format
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a9.png)
 
-Query 3
+**Query 3**
+
 Select * from films where author_t:David* and genere_s:Animation*
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a10.png)
 
-Query4
+**Query4**
+
 Select name,author_t,genre_s from films where name:Harry* and features:[2002 to 2004];
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a11.png)
 
@@ -114,33 +118,41 @@ The books csv file is as shown below
 The data is copied into the textbox in the document upload screen and the document is uploaded. The success message indicates that the document has been successfully uploaded into sole
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a13.png)
+
+The schema.xml file shows the fields used in the books data file
+
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a13.2.png)
 
-Query 1
+**Query 1**
 
 Select * from books where genre_s :scoff and inStock=true;
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a14.png)
 
-Query2
+**Query2**
+
 Select * from books where author : Isaac Asimov
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a15.png)
 
-Query3
+**Query3**
+
 Select * from books where author:George R.R Martin;
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a16.png)
 
-Query4
+**Query4**
+
 Select * from books where inStock:true;
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a17.png)
-Query5
+**Query5**
+
 Select * from books where sequence_i:2;
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a18.png)
-Query6
+**Query6**
+
 Select * from books where inStock:false;
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a19.png)
 
