@@ -7,6 +7,8 @@
 
 # Parallel Indexing : Solr and Lucene
 
+Solr is an open-source enterprise-search platform, written in Java, from the Apache Lucene project. Its major features include full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, database integration, NoSQL features[2] and rich document (e.g., Word, PDF) handling.It uses the Lucene Java search library at its core for full-text indexing and search
+
 The solr UI has the following options
 
 * 1)Dashboard - Gives general system information
@@ -24,7 +26,7 @@ The core selector gives details about the core selected. The following are the o
 * 6)Plugins/stats - Shows the statistics for plugins and installed components
 * 7)Query - Structured query can be executed and results can be analaysed.
 
-A core is a running instance of Lucene along with all of the solr configuration.Its a full copy of lucene index with it's own schema and configuration.
+**`A core is a running instance of Lucene along with all of the solr configuration.Its a full copy of lucene index with it's own schema and configuration.`**
 
 Query screen fields
 * 1. Request handler - Specify request handler (Standard : select)
@@ -37,7 +39,7 @@ Query screen fields
 * 8. debug query - Used to augment debug information
 
 The default request handler is select. The result of the data can be obtained in JSON,CSV,XML etc.
-The URL for making a query is made up of hostname, portnumber(8983),request handler for query and the query itself. Looking at the response in an XML structure we can see that it has the following components
+The URL for executing a query is made up of hostname, portnumber(8983),request handler for query and the query itself. Looking at the response in an XML structure we can see that it has the following components
 
     a)Response header- In it if the status is 0, query got executed with no errors. Qtime is the query time. 
                         params are the parameters being passed from the query.
@@ -54,18 +56,21 @@ The URL for making a query is made up of hostname, portnumber(8983),request hand
 
 # 1)Film Dataset
 
-Using the following commands, the solr 
+Using the following commands, the solr core is created. Log configuration is defined.
+
+New instance directories are created for each datasets.
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a1.png)
 
 
 The schema file contains details about document fields and how to treat when documents added to or queried from the index
-name: field name
-Type : field type (string,int etc)
-Indexed : true: its searched and can be used for sorting
-Stored : false : cannot be retrieved true : can be retrieved after getting results
-multivalued : sub sections for the filed
-Dynamic fields - Fileds are not defined until we index it. Not predefined in schema
+
+* name: field name
+* Type : field type (string,int etc)
+* Indexed : true: its searched and can be used for sorting
+* Stored : false : cannot be retrieved true : can be retrieved after getting results
+* multivalued : sub sections for the filed
+* Dynamic fields - Fileds are not defined until we index it. Not predefined in schema
 
 
 
@@ -108,6 +113,11 @@ Select * from films where author_t:David* and genere_s:Animation*
 
 Select name,author_t,genre_s from films where name:Harry* and features:[2002 to 2004];
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a11.png)
+
+**Query5**
+
+Select * from films where name:[300] or genre_s:Adventure;
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP6/ScrenShots/a28.png)
 
 # 2) Books dataset
 
