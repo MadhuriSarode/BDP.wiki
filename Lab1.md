@@ -173,32 +173,46 @@ Once the document column ids and the schema.xml file are compatible, the data ge
 
 
 The following are the queries executed using select request handler in the query window.
-Query 1:
+
+### Query 1:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq1.png)
-Query 2:
+### Query 2:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq2.png)
-Query 3:
+### Query 3:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq3.png)
-Query 4:
+### Query 4:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq4.png)
-Query 5:
+### Query 5:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq5.png)
-Query 6:
+### Query 6:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq6.png)
-Query 7:
+### Query 7:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq7.png)
-Query 8:
+### Query 8:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq8.png)
-Query 9:
+### Query 9:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq9.png)
-Query 10:
+### Query 10:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq10.png)
-Query 11:
+### Query 11:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq11.png)
-Query 12:
+### Query 12:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq12.png)
-Query 13:
-![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq13.png)
 
 
 
+
+References:
+
+[hive_complex_data_types](https://acadgild.com/blog/hive-complex-data-types-with-examples)
+
+[hive_Beginner](https://acadgild.com/blog/hive-beginners-guide)
+
+
+Contributions:
+24 : Madhuri Sarode: Question1 Resolved mapper code for finding facebook friends, Reducer and combiner part for the usecase of finding the common friends between each friends.
+Question 3 : Cleaned zomato data for both solr and hive.
+
+4 : Chennupati,Bhargavi Saipoojitha : Question2 :Resolved mapper and reducer code for finding the top 5 categories with maximum number of videos uploaded and top 10 rated videos on youtube .
+
+16 : Bhavana Deepti : Uploaded zomato data file onto hive and Solr. Used complex data types in data table creation. Executed 10 queries in both hive and Solr on the data set.
