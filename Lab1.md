@@ -106,6 +106,8 @@ The output is sorted and top 10 is printed as follows.  [YouTubeTop10Ratings](ht
 
 # 3)Dataset analysis using Hive and Solr
 
+
+## Hive
 We login to Hive and create database, under which tables can be created.
 Use database command is used to specify hive to use the database name specified.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a1.png)
@@ -149,4 +151,54 @@ After the data has been loaded onto the table, the following queries can be appl
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq11.png)
 ### Query12:
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq12.png)
+
+
+
+***
+
+
+## Solr
+
+The document using Solr for indexing and then queried.
+
+The Solr new instance directory is created, and a collection named zomato is created.
+In that collection we upload a document which is indexed by Solr Lucene.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/s1.png)
+The Schema.xml shows the various column ids and the unique Ids that the document contains.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/s2.png)
+The data is updated using update request handler.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/s3a.png)
+Once the document column ids and the schema.xml file are compatible, the data gets uploaded and indexed. The success message shows this.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/s3b.png)
+
+
+The following are the queries executed using select request handler in the query window.
+Query 1:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq1.png)
+Query 2:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq2.png)
+Query 3:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq3.png)
+Query 4:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq4.png)
+Query 5:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq5.png)
+Query 6:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq6.png)
+Query 7:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq7.png)
+Query 8:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq8.png)
+Query 9:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq9.png)
+Query 10:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq10.png)
+Query 11:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq11.png)
+Query 12:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq12.png)
+Query 13:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/sq13.png)
+
+
 
