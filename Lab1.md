@@ -68,6 +68,38 @@ For each pair of friends, common friends are listed. [Output.txt](https://github
 
 # 2) Map reduce functionality applied to analyze youtube dataset
 
+The java code [YoutubeVideos.java](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Source_Code/YouTubeVideos.java) and the below image shows the code for finding out what are the top 5 categories with maximum number of videos uploaded.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a1.png)
+
+The Maven clean install is performed in the project directory. After the successful install, the jar file is created in the target directory
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a2.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a3.png)
+
+This jar file executable is run on the input file to get the output.
+The format of the command is as follows
+hadoop jar 'jarfile name along with location' 'Classname to run' 'inputfilepath' 'outputfilepath'
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a4.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a5.png)
+
+The input data file [Sample_Youtube_DataSet.txt](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Input_Sample_Data/Sample_Youtube_Dataset.txt) is as follows.The data file has been cleaned. Few columns which were too large and of no use such as related video IDs are removed. The file columns are re-arranged as video ID, category , rating and so on..
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a6.png)
+
+The output file HDFS is generated after the jar file has been run with input file. Shows the count of all the categories and their count 
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a7.png)
+
+The data from the output file is taken and sort command is applied on it and first 5 records are printed.This shows the required [output](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Output_Data/YoutubeTop5Categories.txt) for the question
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a8.png)
+
+The java file for finding out the top 10 rated videos on youtube is as follows. [YoutubeVideosRatings.java](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Source_Code/YouTubeVideos.java).
+The jar is run after maven installation.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a9.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a10.png)
+
+The output HDFS file shows all the aggregate ratings for all the videos in the file. 
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a11.png)
+
+The output is sorted and top 10 is printed as follows.  [YouTubeTop10Ratings](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Output_Data/YoutubeTop10Ratings.txt)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a12.png)
 
 
 
