@@ -202,14 +202,14 @@ The following are the queries executed using select request handler in the query
 
 
 
-References:
+# References:
 
 [hive_complex_data_types](https://acadgild.com/blog/hive-complex-data-types-with-examples)
 
 [hive_Beginner](https://acadgild.com/blog/hive-beginners-guide)
 
 
-Contributions:
+# Contributions:
 24 : Madhuri Sarode: Question 1 : Resolved mapper code for finding facebook friends, Reducer and combiner part for the usecase of finding the common friends between each friends.
 Question 3 : Cleaned zomato data for both solr and hive. (34%)
 
