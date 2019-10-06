@@ -210,9 +210,9 @@ References:
 
 
 Contributions:
-24 : Madhuri Sarode: Question1 Resolved mapper code for finding facebook friends, Reducer and combiner part for the usecase of finding the common friends between each friends.
-Question 3 : Cleaned zomato data for both solr and hive.
+24 : Madhuri Sarode: Question 1 : Resolved mapper code for finding facebook friends, Reducer and combiner part for the usecase of finding the common friends between each friends.
+Question 3 : Cleaned zomato data for both solr and hive. (34%)
 
-4 : Chennupati,Bhargavi Saipoojitha : Question2 :Resolved mapper and reducer code for finding the top 5 categories with maximum number of videos uploaded and top 10 rated videos on youtube .
+4 : Chennupati,Bhargavi Saipoojitha : Question2 :Resolved mapper and reducer code for finding the top 5 categories with maximum number of videos uploaded and top 10 rated videos on youtube . (33%)
 
-16 : Bhavana Deepti : Uploaded zomato data file onto hive and Solr. Used complex data types in data table creation. Executed 10 queries in both hive and Solr on the data set.
+16 : Bhavana Deepti : Question 3: Uploaded zomato data file onto hive and Solr. Used complex data types in data table creation. Executed 10 queries in both hive and Solr on the data set.(33%)
