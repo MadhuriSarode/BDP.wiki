@@ -102,5 +102,51 @@ The output is sorted and top 10 is printed as follows.  [YouTubeTop10Ratings](ht
 ![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q2Screenshots/a12.png)
 
 
+***
 
+# 3)Dataset analysis using Hive and Solr
+
+We login to Hive and create database, under which tables can be created.
+Use database command is used to specify hive to use the database name specified.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a1.png)
+
+Create table zomato with all the columns from the input data file. The complex data types struct is used for Cuisines, array string for locality and map of string, string for currency. The usage and querying of the data from these complex data fields are shown below.
+The delimiter '$' in the last row of table creation says, the collections such as arrays, struct are separated by $. And maps keys terminated by ':' says, the map key value pairs are separated.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a2.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a3.png)
+
+The data file is loaded onto the table
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a4.png)
+
+The input zomato.csv file is as follows.
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/a5.png)
+
+
+After the data has been loaded onto the table, the following queries can be applied 
+### Query1:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq1.png)
+### Query2:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq2.png)
+### Query3:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq3.png)
+### Query4:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq4.png)
+### Query5:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq5.png)
+### Query6:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq6a.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq6b.png)
+### Query7:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq7.png)
+### Query8:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq8.png)
+### Query9:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq9a.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq9b.png)
+### Query10:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq10.png)
+### Query11:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq11.png)
+### Query12:
+![](https://github.com/MadhuriSarode/BDP/blob/master/Lab_1/Q3ScrenShots/hq12.png)
 
