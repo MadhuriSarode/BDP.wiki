@@ -17,6 +17,9 @@ Data can be distributed over servers in Cassandra and it can  operate  strongly 
 
 
 The hierarchy of elements in Cassandra is:
+
+
+
 •	Cluster
 
           Data center(s)
