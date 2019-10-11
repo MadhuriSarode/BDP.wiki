@@ -20,7 +20,7 @@ The hierarchy of elements in Cassandra is:
 
 
 
-•	Cluster
+	Cluster
 
           Data center(s)
 
