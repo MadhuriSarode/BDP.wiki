@@ -9,7 +9,7 @@
 
 ***
 
-Apache Cassandra is a free and open-source, distributed, wide column store, `NoSQL database` management system designed to handle large amounts of data across many commodity servers, providing high availability with no single point of failure.
+Apache Cassandra is a free and open-source, distributed, wide column store, **`NoSQL database`** management system designed to handle large amounts of data across many commodity servers, providing high availability with no single point of failure.
 
 
 Data can be distributed over servers in Cassandra and it can  operate  strongly  on multiple data  centres  which  are distributed  over  the World,  along with replication  which  gives  the Cassandra  the ability  to operate on low latency  servers.
@@ -32,25 +32,25 @@ The hierarchy of elements in Cassandra is:
                      Node (more accurately, a vnode)
 
 
-A `vnode(virtual node) is the data storage layer within a server`.
+A **`vnode(virtual node) is the data storage layer within a server`.**
 A server is the Cassandra software. A server is installed on a machine, where a machine is either a physical server, an EC2 instance, or similar.
 
-The Cassandra is `elastic and scalable`. With no downtime or restarting needed for the configuration of the system, whenever node is added to the channel it starts operating straight away without the system to be restarted.
+The Cassandra is **`elastic and scalable`**. With no downtime or restarting needed for the configuration of the system, whenever node is added to the channel it starts operating straight away without the system to be restarted.
 
 
 
-For each column family, `there are 3 layer of data stores: memtable, commit log and SSTable`.
+For each column family, **`there are 3 layer of data stores: memtable, commit log and SSTable`**.
 1 For efficiency, Cassandra does not repeat the names of the columns in memory or in the SSTable
 
 An SSTable provides a persistent, ordered immutable map from keys to values, where both keys and values are arbitrary byte strings.
-Memtables and SSTables are maintained per table. The commit log is shared among tables. SSTables are immutable, not written to again after the memtable is flushed. `The SSTables are files stored on disk`.
+Memtables and SSTables are maintained per table. The commit log is shared among tables. SSTables are immutable, not written to again after the memtable is flushed. **`The SSTables are files stored on disk`**.
  
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/Memory.png)
 
 
 
 Distribution is in an ordered or random manner,Distribution of Data is Automatic.
-When data is provided ,it automatically distributes the data across several data centres or  hybrid cloud fashion.Cassandra shows a true “`read/write-anywhere design”`.
+When data is provided ,it automatically distributes the data across several data centres or  hybrid cloud fashion.Cassandra shows a true **“`read/write-anywhere design”`**.
 It means that no one is aware of where the data has been written.This tells us that if there is any machine in the Cassandra ring,It will have the ability of reading and writing no matter if it’s in single cluster setup or multi cluster setup.
 
 
