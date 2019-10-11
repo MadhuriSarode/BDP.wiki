@@ -18,10 +18,16 @@ Data can be distributed over servers in Cassandra and it can  operate  strongly 
 
 The hierarchy of elements in Cassandra is:
 •	Cluster
+
           Data center(s)
+
                Rack(s)
+
                   Server(s)
+
                      Node (more accurately, a vnode)
+
+
 A vnode(virtual node) is the data storage layer within a server.
 A server is the Cassandra software. A server is installed on a machine, where a machine is either a physical server, an EC2 instance, or similar.
 
