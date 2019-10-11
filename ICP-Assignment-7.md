@@ -74,29 +74,34 @@ We use the command **`use keyspacename;`** to direct Cassandra to use the specif
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/a1.png)
 
 
-Query1:
+### Query1:
+
 Employee table is created and data is inserted as follows.
 The available data in the entire table is seen as follows.
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q1.png)
 
-Query 2:
+### Query 2:
+
 The new column salary is added to the table employee1 using alter  command. The records are updated to fill in salary values and the details of the employees whose job title is clerk is viewed using following command
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q2a.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q2b.png)
 
 
-Query3:
+### Query3:
+
 The records of the employees whose hiredate is February 18 2000 can be queried as follows
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q3.png)
 
-Query4:
+### Query4:
+
 Just few columns can be queried from the table
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q4.png)
 
-Query5:
+### Query5:
+
 A new column manager is added to the table to indicate who the manager is of the employee. We update the records of each employees with their manager names.
 Selecting the records whose salary is greater than 45000 is as follows.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP7/Screnshots/q5.png)
