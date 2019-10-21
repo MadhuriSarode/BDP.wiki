@@ -48,9 +48,21 @@ The below Program shows the code for the 3 transformations and actions used.
 
 **Transformation 1** : Filtering the strings having the regex pattern [A-Za-z] and of length > 4
 
-**Transformation 2** : Filtering only for integers
 
-**Transformation 3** : Extracting distinct words alone
+val transformation1 = input.flatMap(x => x.split(" ").filter(x => x.matches("[A-Za-z]+") && x.length > 4))
+
+
+
+**Transformation 2** : Filtering only for integers. So the input words which matches the pattern 0,1..9 is filtered.
+
+val transformation2 = input.flatMap(x => x.split(" ").filter(x => x.matches("[0-9]+")))
+
+
+
+
+**Transformation 3** : Extracting distinct words alone using distinct() function
+val transformation3 = words.distinct()
+
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%201.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%202.png)
@@ -75,6 +87,19 @@ The program **output for transformation 2**
 The program **output for transformation 3**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%206.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%207.png)
+
+
+
+Action 1 : Counting and printing the number of words in the input file
+      val action1= words.count()
+      
+
+Action 2 : Printing the first element in the dataset
+      val action2=words.first()
+
+
+Action 3 : Printing the first 5 elements using take() command and foreach() command
+      val action3=words.take(5).foreach(println)
 
 
 ***
