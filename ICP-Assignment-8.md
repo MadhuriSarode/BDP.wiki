@@ -75,3 +75,17 @@ The program **output for transformation 2**
 The program **output for transformation 3**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%206.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%207.png)
+
+
+
+2) Secondary Sort 
+
+
+The following shows the code for secondary sort
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2010.png)
+
+The input file is as follows with the temperature readings
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%209.png)
+
+The sorted output is as follows
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2011.png)
