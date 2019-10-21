@@ -113,6 +113,12 @@ The program **output for transformation 3**
 
 # 2) Secondary Sort 
 
+***
+
+**Partitioning in Apache Spark**
+One important way to **`increase parallelism of spark processing`** is to increase the number of executors on the cluster. However, knowing how the data should be distributed, so that the cluster can process data efficiently is extremely important. The secret to achieve this is partitioning in Spark. Apache Spark manages data through RDDs using partitions which help parallelize distributed data processing with negligible network traffic for sending data between executors. By default, Apache Spark reads data into an RDD from the nodes that are close to it.
+
+
 **Characteristics of Partitions in Apache Spark**
 
 
