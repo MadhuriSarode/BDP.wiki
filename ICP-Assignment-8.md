@@ -129,7 +129,7 @@ One important way to **`increase parallelism of spark processing`** is to increa
 * Partitions in Spark do not span multiple machines.
 
 
-The approach involves using the MapReduce framework for sorting the reducer values (this does not require in-reducer sorting of values passed to the reducer). This approach consists of creating a composite key by adding a part of, or the entire value to, the natural key to achieve sorting objectives.
+**Secondary Sort :**The approach involves using the MapReduce framework for sorting the reducer values (this does not require in-reducer sorting of values passed to the reducer). This approach consists of creating a composite key by adding a part of, or the entire value to, the natural key to achieve sorting objectives.
 
 This is a summary of the approach:
 
