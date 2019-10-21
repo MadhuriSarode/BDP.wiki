@@ -34,7 +34,7 @@ Spark can create distributed datasets from any storage source supported by Hadoo
 
 ***
 
-### 1)Transformations and actions on word count program**
+### 1)Transformations and actions on word count program
 
 The first thing a Spark program must do is to create a SparkContext object, which tells Spark how to access a cluster. To create a SparkContext you first need to build a SparkConf object that contains information about your application.The appName parameter is a name for your application to show on the cluster UI. master is a Spark, Mesos or YARN cluster URL, or a special “local” string to run in local mode.
 
@@ -98,7 +98,7 @@ The program **output for transformation 3**
       val action1= words.count()
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2012.png)      
 
-**Action 2 : **Printing the first element in the dataset
+**Action 2 : ** Printing the first element in the dataset
       val action2=words.first()
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2013.png)
 
