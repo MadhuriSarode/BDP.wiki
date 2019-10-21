@@ -77,15 +77,29 @@ The program **output for transformation 3**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%207.png)
 
 
+***
 
-2) Secondary Sort 
 
+# 2) Secondary Sort 
+
+The approach involves using the MapReduce framework for sorting the reducer values (this does not require in-reducer sorting of values passed to the reducer). This approach consists of creating a composite key by adding a part of, or the entire value to, the natural key to achieve sorting objectives.
+
+
+This is a summary of the approach:
+
+* Use the Value-to-Key Conversion design pattern: form a composite intermediate key, (K, V1), where V1 is the secondary key. Here, K is called a natural key. To inject a value (i.e., V1) into a reducer key, simply create a composite key (for details, see the DateTemperaturePair class). In our example, V1 is the temperature data.
+
+
+* Let the MapReduce execution framework do the sorting (rather than sorting in memory, let the framework sort by using the cluster nodes).
+
+
+* Preserve state across multiple key-value pairs to handle processing
 
 The following shows the code for secondary sort
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2010.png)
 
-The input file is as follows with the temperature readings
+The input file is as follows with the temperature readings.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%209.png)
 
-The sorted output is as follows
+The sorted output is as follows.Output the temperature for every year-month with the values sorted in ascending order
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2011.png)
