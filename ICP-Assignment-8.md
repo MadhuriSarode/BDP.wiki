@@ -90,18 +90,18 @@ The program **output for transformation 3**
 
 
 
-Action 1 : Counting and printing the number of words in the input file
+**Action 1 :** Counting and printing the number of words in the input file
       val action1= words.count()
-      
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2012.png)      
 
-Action 2 : Printing the first element in the dataset
+**Action 2 : **Printing the first element in the dataset
       val action2=words.first()
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2013.png)
 
-
-Action 3 : Printing the first 5 elements using take() command and foreach() command
+**Action 3 :** Printing the first 5 elements using take() command and foreach() command
       val action3=words.take(5).foreach(println)
 
-
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2014.png)
 ***
 
 
