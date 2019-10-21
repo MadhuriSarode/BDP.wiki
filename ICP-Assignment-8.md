@@ -91,7 +91,9 @@ The program **output for transformation 3**
 
 ***
 
-### Spark Actions
+##  Spark Actions
+
+
 **Action 1 :** Counting and printing the number of words in the input file
       val action1= words.count()
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP8/Screenshots/File%2012.png)      
