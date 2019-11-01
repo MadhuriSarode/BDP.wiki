@@ -1,6 +1,4 @@
 ### Student ID : 24 : Madhuri Sarode
-### Student ID : 4 : Bhargavi
-### Student ID : 16 : Bhavana
 
 
 # Apache Spark Practice 
@@ -20,7 +18,7 @@ Take adjacent pairs of two singleton lists and merge them to form a list of 2 el
 Repeat the process till a single sorted list of obtained.
 While comparing two sublists for merging, the first element of both lists is taken into consideration. While sorting in ascending order, the element that is of a lesser value becomes a new element of the sorted list. This procedure is repeated until both the smaller sublists are empty and the new combined sublist comprises all the elements of both the sublists.
 
-The merge sort algorithm program is as follows.
+The merge sort algorithm program is as follows.[MergeSort.scala](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Code/WordCount_Latest/src/main/scala/MergeSort.scala)
 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Screenshots/File%201.png)
 The output shows that the input array is sorted.
@@ -41,7 +39,7 @@ Pop a node from stack to select the next node to visit and push all its adjacent
 Repeat this process until the stack is empty. However, ensure that the nodes that are visited are marked. This will prevent you from visiting the same node more than once. If you do not mark the nodes that are visited and you visit the same node more than once, you may end up in an infinite loop.
 
 
-The program for depth first search is as follows
+The program for depth first search is as follows.[DepthFirstSearch](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Code/WordCount_Latest/src/main/scala/Bfs.scala)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Screenshots/File%202.png)
 
 The output is as shown below
