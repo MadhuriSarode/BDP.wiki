@@ -39,7 +39,7 @@ Pop a node from stack to select the next node to visit and push all its adjacent
 Repeat this process until the stack is empty. However, ensure that the nodes that are visited are marked. This will prevent you from visiting the same node more than once. If you do not mark the nodes that are visited and you visit the same node more than once, you may end up in an infinite loop.
 
 
-The program for depth first search is as follows.[DepthFirstSearch](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Code/WordCount_Latest/src/main/scala/Bfs.scala)
+The program for depth first search is as follows.[DepthFirstSearch.scala](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Code/WordCount_Latest/src/main/scala/Bfs.scala)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP9/Screenshots/File%202.png)
 
 The output is as shown below
