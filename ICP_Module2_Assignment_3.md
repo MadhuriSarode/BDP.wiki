@@ -31,12 +31,13 @@ The output is as follows
 5.Use Groupby Query based on treatment.
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/File%205.png)
 The output is as follows
-![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/Output/File%205.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/Output/File5a.png)
 ## Part – 2:
 
 ***
 1.Apply the basic queries related to Joins and aggregate functions (at least 2)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/File%206.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/Output/File5b.png)
 The output is as follows
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP10/ScreenShots/Output/File%206.png)
 2.Write a query to fetch 13th Row in the dataset. 
