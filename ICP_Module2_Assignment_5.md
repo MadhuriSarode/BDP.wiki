@@ -34,3 +34,14 @@ GraphFrames jar is installed and added to the project
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%209.png)
 **11)Apply the motif findings.**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2010.png)
+
+Bonus Question
+1.Vertex degree
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2012.png)
+2.What are the most common destinations in the dataset from location to location?
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2013.png)
+3.What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2014.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2015.png)
+4.Save graphs generated to a file.
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2016.png)
