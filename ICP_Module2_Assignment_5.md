@@ -6,22 +6,22 @@ Madhuri Sarode : 24
 ***
 
  **Installation**
-GraphFrames jar is installed and added to the project 
+GraphFrames jar is installed and added to the project as an external jar 
 
 ***
 
 
-**1)Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.**
+**1)Import the dataset as a csv file and create data frames directly on import, than create graph out of the data frame created.**. The data set is imported from files 201508_trip_data.csv and 201508_station_data.csv
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%201.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%202.png)
-**2)Concatenate chunks into list & convert to DataFrame**
+**2)Concatenate chunks into list & convert to DataFrame** :Here the latitude and longitude columns are concatenated and displayed as a single value
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%203.png)
-**3)Remove duplicates**
+**3)Remove duplicates**. Only unique / distinct values of the column is filtered and displayed. The display() function helps in it
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%204.png)
-**4)Name Columns**
+**4)Name Columns** : The columns are renamed by replacing their old names
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%205.png)
-**5)Output DataFrame**
-**6)Show some vertices**
+**5)Output DataFrame** : The dataframes of the datasets can be visualized with the column header and data in it, having the new column names.
+**6)Show some vertices** :The graph's vertices and edges are recorded in a csv file,
 **7)Show some vertices**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2011.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%206.png)
