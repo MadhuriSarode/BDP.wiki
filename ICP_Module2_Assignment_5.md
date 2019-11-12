@@ -19,11 +19,13 @@ GraphFrames jar is installed and added to the project
 4)Name Columns
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%205.png)
 5)Output DataFrame
-![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%206.png)
-![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%207.png)
 6)Show some vertices
 7)Show some vertices
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%2011.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%206.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%207.png)
+
+
 9)Vertex in-Degree
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP12/Screenshots/File%208.png)
 10)Vertex out-Degree
