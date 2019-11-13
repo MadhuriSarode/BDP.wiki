@@ -20,6 +20,9 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP11/ScreenShots/File%202.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP11/ScreenShots/File%203.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP11/ScreenShots/File%204.png)
+
+Input :  The input is given in console using netstat on port 9999
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP11/ScreenShots/File%2012.png)
 **Output : We can see the word count**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP11/ScreenShots/File%205.png)
 
