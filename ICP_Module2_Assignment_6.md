@@ -46,6 +46,9 @@ The graph details are stored into edges and vertices files.
 ## Bonus question
 
 **1)Apply Label Propagation Algorithm**
+
+Label Propagation Algorithm (LPA) is a simple and fast method for detecting communities within graphs. By construction, the communities obtained by the label propagation process require each node to have at least as many neighbors within its community as it has with each of the other communities.
+
 ![](https://github.com/MadhuriSarode/BDP/blob/master/icp13/File%209.png)
 **2)Apply BFS algorithm**
 ![](https://github.com/MadhuriSarode/BDP/blob/master/icp13/File%2010.png)
