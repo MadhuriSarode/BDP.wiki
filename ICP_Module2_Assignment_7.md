@@ -17,7 +17,7 @@ MLlib is Spark’s machine learning (ML) library's goal is to make practical mac
 
 ## Task 1 : Classification
 
-** A.Naïve Bayes**
+## A.Naïve Bayes
 
 Naive Bayes is a simple multiclass classification algorithm with the assumption of independence between every pair of features. Naive Bayes can be trained very efficiently. Within a single pass to the training data, it computes the conditional probability distribution of each feature given label, and then it applies Bayes’ theorem to compute the conditional probability distribution of label given an observation and use it for prediction.
 NaiveBayes implements multinomial naive Bayes. It takes an RDD of LabeledPoint and an optional smoothing parameter lambda as input, an optional model type parameter (default is “multinomial”), and outputs a NaiveBayesModel, which can be used for evaluation and prediction.
@@ -38,7 +38,7 @@ Bayes’ Theorem is stated as: P(h|d) = (P(d|h) * P(h)) / P(d)
 
 
 ***
-**B.Decision Tree**
+## B.Decision Tree
 
 Decision trees and their ensembles are popular methods for the machine learning tasks of classification and regression. Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions. Tree ensemble algorithms such as random forests and boosting are among the top performers for classification and regression tasks.
 
@@ -53,7 +53,7 @@ The decision tree is a greedy algorithm that performs a recursive binary partiti
 
 ***
 
-**3.Random Forest**
+## 3.Random Forest
 
 Random forests are ensembles of decision trees. Random forests are one of the most successful machine learning models for classification and regression. They combine many decision trees in order to reduce the risk of overfitting. Like decision trees, random forests handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions.
 
@@ -79,3 +79,31 @@ Apart from these randomizations, decision tree training is done in the same way 
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-RF3.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-RF4.png)
 ![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-RF5.png)
+
+***
+
+## Clustering
+
+## A.k-means clustering
+
+**Code**
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/Kmeans_code.png)
+
+**Results**
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-Kmeans1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-Kmeans2.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-Kmeans3.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-Kmeans4.png)
+
+
+***
+## B.Logistic Regression
+Logistic regression is a popular method to predict a categorical response. It is a special case of Generalized Linear models that predicts the probability of the outcomes. In spark.ml logistic regression can be used to predict a binary outcome by using binomial logistic regression, or it can be used to predict a multiclass outcome by using multinomial logistic regression. Use the family parameter to select between these two algorithms, or leave it unset and Spark will infer the correct variant.
+
+**Code**
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/LR_code.png)
+
+**Results**
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-LR1.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-LR2.png)
+![](https://github.com/MadhuriSarode/BDP/blob/master/ICP14/Documentation/File-LR3.png)
