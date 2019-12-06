@@ -6,11 +6,11 @@ MLlib is Spark’s scalable machine learning library consisting of common learni
 
 MLlib is Spark’s machine learning (ML) library's goal is to make practical machine learning scalable and easy. At a high level, it provides tools such as:
 
-1.ML Algorithms: common learning algorithms such as classification, regression, clustering, and collaborative filtering
-2.Featurization: feature extraction, transformation, dimensionality reduction, and selection
-3.Pipelines: tools for constructing, evaluating, and tuning ML Pipelines
-4.Persistence: saving and load algorithms, models, and Pipelines
-5.Utilities: linear algebra, statistics, data handling, etc.
+*  ML Algorithms: common learning algorithms such as classification, regression, clustering, and collaborative filtering
+*  Featurization: feature extraction, transformation, dimensionality reduction, and selection
+*  Pipelines: tools for constructing, evaluating, and tuning ML Pipelines
+*  Persistence: saving and load algorithms, models, and Pipelines
+*  Utilities: linear algebra, statistics, data handling, etc.
 
 ***
 
